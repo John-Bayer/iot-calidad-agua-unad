@@ -70,6 +70,12 @@ También se evaluará el comportamiento del sistema ante diferentes valores simu
 
 Los resultados permitirán documentar el funcionamiento del prototipo y sus limitaciones dentro del alcance académico del proyecto.
 
+
+## Link prototipo operativo
+
+http://186.118.137.244:8060/iot-calidad-agua-unad/
+
+
 ## Repositorio
 
 Este repositorio contiene el código fuente, los componentes de software y la documentación técnica desarrollada durante la implementación del sistema IoT.
